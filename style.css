@@ -7,8 +7,9 @@
 body {
   min-height: 100vh;
   display: flex;
-  justify-content: center;
-  align-items: center;
+  justify-content: center; 
+  align-items: flex-start; 
+  padding-top: 32px;       
   background-color: #000000;
   color: #ffffff;
   font-family: 'Unbounded', sans-serif;

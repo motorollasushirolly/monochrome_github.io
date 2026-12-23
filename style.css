@@ -5,15 +5,18 @@
 }
 
 body {
-  min-height: 100vh;
-  display: flex;
-  justify-content: center; 
-  align-items: flex-start; 
-  padding-top: 32px;       
   background-color: #000000;
   color: #ffffff;
   font-family: 'Unbounded', sans-serif;
   -webkit-font-smoothing: antialiased;
+}
+
+header {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  padding-top: 32px;
+  gap: 8px;
 }
 
 h1 {

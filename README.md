@@ -7,4 +7,4 @@ Monochrome is a large-scale project
 
 The Link
 --------------------------
-[Link](sitelink.md)
+[Link (variant 1)](sitelink.md) or [Link (variant 2)](https://motorollasushirolly.github.io/monochrome_github.io/)
